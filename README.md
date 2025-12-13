@@ -11,6 +11,8 @@
 #### *Contato*
 * Email:
   * Thelasthunter782@gmail.com
+  * contato.vitalo@gmail.com
+    
 * Instagram:
   * https://www.instagram.com/vit.alo/#
   * https://www.instagram.com/igor_soares_420/
